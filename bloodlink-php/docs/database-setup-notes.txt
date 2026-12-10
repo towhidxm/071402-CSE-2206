@@ -1,0 +1,7 @@
+ডাটাবেস হারানো ঠেকাতে `bloodlink` database drop করবেন না এবং কোনো table delete করবেন না।
+
+নতুন installation হলে শুধু একবার browser-এ খুলুন:
+http://localhost/bloodlink-php/setup.php
+
+এখন setup page safe: missing table তৈরি করবে, existing account/patient/chat data delete করবে না। Existing database update করতে খুলুন:
+http://localhost/bloodlink-php/migrate.php

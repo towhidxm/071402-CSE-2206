@@ -1,0 +1,40 @@
+# Secrets / environment
+.env
+.env.*
+!.env.example
+backend/.env
+config.local.php
+
+# Dependencies (re-add via composer if you switch to it)
+# backend/vendor/ is committed because there is no root composer.json
+
+# Generated at runtime
+frontend/static/koolreport_assets/*
+!frontend/static/koolreport_assets/.gitkeep
+frontend/static/[0-9]*/
+output/
+tmp/
+
+# User uploads (private data)
+frontend/static/uploads/profile/*
+!frontend/static/uploads/profile/.htaccess
+!frontend/static/uploads/profile/.gitkeep
+
+# Logs, dumps, backups
+*.log
+*.sql.bak
+*.dump
+backup/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+
+# Browser profiles / crash dumps
+chrome-profile/
+edge-profile/
+*.dmp
